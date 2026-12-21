@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Ifiok Stanislaus — Frontend Developer and Visual Storyteller">
+  <defs>
+    <radialGradient id="glow" cx="18%" cy="66%" r="70%">
+      <stop offset="0" stop-color="#2f7dff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#2f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#0b1222" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#060912"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="90" y="176" width="200" height="6" rx="3" fill="#2f7dff"/>
+  <text x="90" y="290" font-family="Segoe UI, system-ui, -apple-system, sans-serif"
+        font-size="74" font-weight="700" fill="#f3f7ff">Ifiok Stanislaus</text>
+  <text x="90" y="352" font-family="Segoe UI, system-ui, -apple-system, sans-serif"
+        font-size="34" fill="#58a6ff">Video Editor &amp; Software Engineering Student</text>
+  <text x="90" y="416" font-family="Segoe UI, system-ui, -apple-system, sans-serif"
+        font-size="21" font-weight="700" fill="#9ba9bf" letter-spacing="1.5">CAPCUT · CHURCH &amp; MINISTRY VIDEO · HTML · CSS · JAVASCRIPT</text>
+</svg>

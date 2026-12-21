@@ -1,0 +1,46 @@
+# ---- OS / editor junk -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# ---- Python / Flask practice projects --------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+ENV/
+instance/
+*.sqlite3
+
+# ---- Node (if a tool ever gains a package.json) ----------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ---- Secrets / local config -------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.secrets/
+.netrc
+.git-credentials
+
+# ---- Local scratch ----------------------------------------------------------
+notes.local.md
+*.local.*

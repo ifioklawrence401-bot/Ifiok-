@@ -1,161 +1,109 @@
-# Ifiok Stanislaus — Portfolio Strategy & Build Guide
+# Ifiok Stanislaus — Personal Portfolio
 
-## 1. Strategic position
+Premium dark **Modern Tech** portfolio for:
 
-**Positioning statement:** Ifiok is an emerging frontend developer and experienced church-media creative who combines web foundations with four years of videography, cinematography, and video-editing practice.
+**Ifiok Stanislaus** — Video Editor & Software Engineering Student
 
-**Primary audience:** Potential creative-service clients.
+## Stack
 
-**Secondary audience:** Employers hiring junior or trainee frontend talent.
+- Semantic HTML5
+- Modern CSS (custom properties, grid/flex, responsive)
+- Vanilla JavaScript (nav, reveal, form feedback, password toggle)
+- Google Fonts: Syne (display) + DM Sans (body)
 
-**Primary conversion:** Book a creative service through the contact section.
-
-**Secondary conversions:** Explore work, contact Ifiok about a full-time frontend role, and review skills/experience.
-
-**Brand attributes:** Creative, professional, faith-grounded, honest, continuously improving.
-
-The website deliberately labels JavaScript and React as “currently learning” and the portfolio project as “in development.” This creates credibility rather than overstating experience.
-
-## 2. Sitemap
-
-This is a focused one-page site to avoid thin pages while the body of work grows:
-
-1. Home / Hero
-2. About
-3. Skills & tools
-4. Selected work
-   - Featured frontend project
-   - Video showcase
-5. Experience & education
-6. Services
-7. Contact / booking enquiry
-8. Footer / social platforms
-
-Future pages to add when content is ready:
-- `/work/project-name` case-study pages
-- `/videos` filtered video gallery
-- `/about` extended biography
-- `/resume.pdf` downloadable CV
-
-## 3. Content structure
-
-### Hero
-- Strong dual-discipline statement: web + motion
-- Availability message for full-time frontend roles
-- Primary CTA: Book a creative service
-- Secondary CTA: Explore work
-- Location and four-year media experience
-
-### About
-- Short professional narrative
-- Honest academic status and learning path
-- Connection between creativity, code, camera, and purpose
-
-### Skills
-- Frontend foundations: HTML, CSS, responsive design
-- Learning: JavaScript, React
-- Media: videography, cinematography, editing
-- Tools: VS Code, GitHub, CapCut
-- Strength: creativity
-
-### Work
-- Portfolio website shown as an in-development case study
-- Visual representation instead of a fake screenshot
-- Three polished, clearly labelled video placeholders
-- Future work should include context, responsibility, process, and outcome—not only images
-
-### Experience & education
-- Four-year role at Lifegate Power Ministries, Ikot Abasi
-- 300-level Software Engineering degree, expected 2029
-
-### Services
-- Frontend website development
-- Videography and cinematography
-- Video editing
-- Christian content creation
-
-### Contact
-- Booking-led headline
-- Email and phone links
-- Accessible enquiry form that opens the visitor's email application
-- No claim that data is sent to a server
-
-## 4. Visual design system
-
-- **Direction:** Dark, cinematic, professional
-- **Primary background:** `#060912`
-- **Surface:** `#0D1424`
-- **Primary accent:** `#2F7DFF`
-- **Bright accent:** `#58A6FF`
-- **Text:** `#F3F7FF`
-- **Muted text:** `#9BA9BF`
-- **Typography:** Native system sans-serif stack for speed and reliability
-- **Radius:** 9–28px depending on component hierarchy
-- **Spacing:** Responsive 4/8px-derived rhythm; generous desktop whitespace
-- **Visual motif:** Fine grid, blue radial light, UI frames, cinematic contrast
-
-## 5. Responsive layout
-
-- **Desktop:** Two-column hero; split content; 2-column capability cards; large featured project; 3-column video showcase.
-- **Tablet:** Stacked hero and core content; 2-column video cards; compact navigation menu.
-- **Mobile:** Single column; full-width CTAs; simplified content hierarchy; touch-friendly menu and controls.
-
-Breakpoints are at 900px and 620px. Font sizes use `clamp()` to adapt smoothly.
-
-## 6. UX, accessibility, motion
-
-- Semantic landmarks and heading order
-- Skip-to-content link
-- Keyboard focus styles
-- Touch targets around 44px or larger
-- Contrast designed for dark backgrounds
-- Reduced-motion support via `prefers-reduced-motion`
-- Intersection-based reveals used only as subtle enhancement
-- Clearly labelled placeholders to avoid dead or misleading content
-- Phone and email use correct URI schemes
-
-## 7. SEO & performance
-
-Included:
-- Unique title and meta description
-- Open Graph title, description, and locally hosted preview graphic
-- Person schema in JSON-LD
-- Semantic HTML
-- Local CSS, JavaScript, SVG assets; no external runtime dependencies
-- Small image footprint and system fonts
-- Deferred JavaScript
-
-Before launch:
-1. Replace placeholder social items with real links.
-2. Replace the current profile photo whenever a dedicated studio headshot becomes available.
-3. Export a web-optimized social preview as 1200×630 PNG/WebP.
-4. Add a production domain to canonical and Open Graph metadata.
-5. Add real video thumbnails and compressed/hosted videos.
-6. Connect the form to Formspree, Netlify Forms, or a custom serverless endpoint if in-browser delivery is desired.
-7. Add Google Search Console and a privacy-friendly analytics tool if needed.
-
-## 8. Updating the portfolio
-
-- Main content: `index.html`
-- Colors/layout: `styles.css`
-- Menu, animation, contact behavior: `script.js`
-- Identity assets: `assets/`
-
-When adding a project, use this case-study sequence:
-1. Problem/context
-2. Your exact role
-3. Process and decisions
-4. Technologies/tools
-5. Key features
-6. Outcome or evidence
-7. Live demo and GitHub link
+No build step required.
 
 ## Run locally
 
-Open `index.html` directly, or serve the folder:
-
 ```bash
-python3 -m http.server 8000
+# From this folder
+python3 -m http.server 5173
+# Open http://localhost:5173
 ```
 
-For deployment, upload the folder to GitHub Pages, Netlify, Cloudflare Pages, or Vercel.
+Or open `index.html` directly in a browser.
+
+## Files
+
+```
+.
+├── index.html          single-page portfolio (hero → contact → footer)
+├── login.html          sign-in page (demo UI, no backend)
+├── css/
+│   ├── styles.css      design system + all portfolio sections
+│   └── login.css       sign-in page only
+├── js/
+│   ├── main.js         nav, scroll reveal, active link, contact form, CV button
+│   └── login.js        validation, show/hide password, demo submit
+├── assets/
+│   ├── favicon.svg
+│   ├── social-preview.png   1200×630 for Open Graph / Twitter
+│   ├── social-preview.svg   vector source
+│   └── ifiok-profile.webp   720×900 portrait slot
+├── docs/
+│   ├── brand-strategy.md          phase 2 — positioning and voice
+│   └── information-architecture.md phase 3 — sections and CTAs
+└── tools/
+    └── check_site.py   verifies every file in this folder actually works
+```
+
+## What works right now
+
+| Feature | State |
+|---|---|
+| Mobile nav (hamburger, Escape, click-outside link) | working |
+| Scroll reveal | working, honours `prefers-reduced-motion` |
+| Active nav highlight | working |
+| Contact form | working — opens the visitor's email app with the message filled in (`mailto:`) |
+| CV button | shows "not uploaded yet" until you add a PDF |
+| Sign-in page | working demo — validation, show/hide password, loading state, no backend |
+
+No fabricated clients, metrics, or links. Placeholders are still labelled.
+
+## Still to add (only you can supply these)
+
+| Item | Where | What it needs |
+|---|---|---|
+| Real portrait | `assets/ifiok-profile.webp` | replace the file, keep the same name (720×900, 4:5) — the hero photo slot picks it up automatically |
+| CV file | `#cv-download` in `index.html` | add the PDF (e.g. `assets/ifiok-cv.pdf`) and change `href="#"` to it, drop `aria-disabled` |
+| Video reel | `.reel-placeholder` in Work | replace the placeholder block with a YouTube/Vimeo embed or `<video>` |
+| Project media | each `.project-card` `.media-placeholder` | swap in real thumbnails |
+| Live demo / repo links | `is-disabled` spans in Work | replace with real `<a href>` once published |
+| Instagram / YouTube | Contact → Elsewhere | add `<a>` tags when the accounts exist (GitHub is already linked) |
+| Real sign-in | `login.html` | needs a backend (Firebase, Supabase, or an API) — the page is honest about being a demo |
+| Form backend | optional | the mailto route needs no backend; wire `#contact-form` to Formspree/Netlify only if you want submissions without a mail app |
+
+## Verify before pushing
+
+```bash
+python3 tools/check_site.py          # static audit — 19 checks
+npm install && npm test              # behavioural tests in jsdom — 16 checks
+```
+
+Checks Python/JS syntax, that every local `href`/`src` resolves, that in-page
+anchors exist, that every id and class a script queries is really in the page,
+that every class used has a CSS rule, that tags are balanced, and that the JSON
+configs parse. **19 checks, all passing.**
+
+`npm test` loads the real `index.html` and `login.html` in jsdom and drives the
+real scripts like a user: opens the hamburger, presses Escape, submits the
+contact form and inspects the generated `mailto:`, toggles the password field,
+and checks the loading state. **16 checks, all passing.**
+
+## Deploying
+
+GitHub Pages: Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
+The `login.html` page is reachable from the footer ("Sign in").
+
+Add the live URL to the canonical / `og:url` tags once it's published.
+
+## Content rules
+
+All copy is based on discovery answers only. No fabricated clients, metrics, or links.
+
+## Brand
+
+- Dark theme, blue trust accent `#3B82F6`
+- Rounded UI, subtle motion
+- Primary CTA: Contact me
+- Audience: churches, ministries, nonprofits

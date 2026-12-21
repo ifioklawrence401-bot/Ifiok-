@@ -1,290 +1,570 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b14">
-  <meta name="description" content="Portfolio of Ifiok Stanislaus, a software engineering student, aspiring frontend developer, videographer, cinematographer, video editor, and Christian content creator in Akwa Ibom State, Nigeria.">
-  <meta name="keywords" content="Ifiok Stanislaus, frontend developer, videographer, video editor, cinematographer, Christian content creator, Akwa Ibom, Nigeria">
-  <meta name="author" content="Ifiok Stanislaus">
-  <meta property="og:title" content="Ifiok Stanislaus — Frontend & Visual Storytelling">
-  <meta property="og:description" content="I build thoughtful web experiences and create cinematic visual stories.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/social-preview.svg">
-  <title>Ifiok Stanislaus | Frontend Developer & Visual Storyteller</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="styles.css" as="style">
-  <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ifiok Stanislaus",
-    "jobTitle": "Aspiring Frontend Developer and Visual Storyteller",
-    "email": "mailto:ifiokawrence401@gmail.com",
-    "telephone": "+2348138192832",
-    "address": {"@type":"PostalAddress","addressRegion":"Akwa Ibom State","addressCountry":"NG"},
-    "alumniOf": {"@type":"CollegeOrUniversity","name":"Federal University of Technology, Ikot Abasi"},
-    "knowsAbout": ["HTML", "CSS", "Frontend Development", "Videography", "Cinematography", "Video Editing", "Christian Content Creation"]
-  }
-  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ifiok Stanislaus — Video Editor & Software Engineering Student. Clear church and ministry video edits. Based in Nigeria." />
+  <meta name="author" content="Ifiok Stanislaus" />
+  <meta property="og:title" content="Ifiok Stanislaus — Video Editor & SE Student" />
+  <meta property="og:description" content="I help ministries turn raw footage into messages people watch." />
+  <meta property="og:type" content="website" />
+  <title>Ifiok Stanislaus — Video Editor & Software Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="assets/social-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ifiok Stanislaus — Video Editor and Software Engineering Student" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/social-preview.png" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="page-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- Navigation -->
   <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Ifiok Stanislaus, home">
-        <span class="brand-mark">IS</span>
-        <span class="brand-name">Ifiok Stanislaus</span>
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Ifiok Stanislaus — home">
+        <span class="logo-mark" aria-hidden="true">IS</span>
+        <span class="logo-text">Ifiok Stanislaus</span>
       </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#services">Services</a>
-        <a class="nav-cta" href="#contact">Book a service</a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
       </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section" aria-labelledby="hero-title">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span> Open to full-time frontend opportunities</p>
-          <h1 id="hero-title">I build for the web.<br><span>I tell stories in motion.</span></h1>
-          <p class="hero-lead">I’m Ifiok, a software engineering student growing into frontend development while creating cinematic videos and faith-driven digital content.</p>
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for freelance edits
+          </p>
+          <h1 id="hero-heading" class="hero-title">Ifiok Stanislaus</h1>
+          <p class="hero-role">Video Editor &amp; Software Engineering Student</p>
+          <p class="hero-headline">I help ministries turn raw footage into messages people watch.</p>
+          <p class="hero-support">
+            B.Tech Software Engineering student at FUT Ikot Abasi.
+            Freelance video editor for church, worship, and ministry content —
+            clear, honest work you can publish with confidence.
+          </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Book a creative service <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a href="#contact" class="btn btn-primary">Contact me</a>
+            <a href="#work" class="btn btn-secondary">View my work</a>
           </div>
           <ul class="hero-meta" aria-label="Quick facts">
-            <li><span>Based in</span> Akwa Ibom, Nigeria</li>
-            <li><span>Experience</span> 4 years in church media</li>
+            <li>Nigeria</li>
+            <li>CapCut · Church media</li>
+            <li>300 Level · SE</li>
           </ul>
         </div>
 
-        <div class="hero-visual reveal" aria-label="Creative portrait placeholder for Ifiok Stanislaus">
-          <div class="visual-frame">
-            <div class="frame-top"><span>CREATIVE / DEVELOPER</span><span>01</span></div>
-            <div class="portrait-placeholder">
-              <img class="profile-photo" src="assets/ifiok-profile.webp" alt="Ifiok Stanislaus smiling in a white outfit" width="720" height="900" fetchpriority="high">
-              <span class="orbit orbit-one" aria-hidden="true"></span>
-              <span class="orbit orbit-two" aria-hidden="true"></span>
-              <div class="scan-line" aria-hidden="true"></div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder" role="img" aria-label="Profile photo placeholder — add your portrait later">
+              <img class="portrait-photo" src="assets/ifiok-profile.webp"
+                   alt="Ifiok Stanislaus" width="720" height="900" loading="lazy"
+                   onerror="this.hidden = true;" />
+              <span class="portrait-initials">IS</span>
+              <span class="portrait-hint">Photo coming soon</span>
             </div>
-            <div class="frame-bottom">
-              <span>Code</span><span>Camera</span><span>Purpose</span>
+            <div class="portrait-badge">
+              <span class="badge-label">Focus</span>
+              <span class="badge-value">Church &amp; ministry video</span>
             </div>
           </div>
-          <div class="floating-card floating-card-one"><span>●</span> Frontend learner</div>
-          <div class="floating-card floating-card-two"><span>◉</span> Visual storyteller</div>
         </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="scroll-line"></span>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Areas of focus">
-      <div class="ticker-track">
-        <span>FRONTEND DEVELOPMENT</span><i></i><span>VIDEOGRAPHY</span><i></i><span>VIDEO EDITING</span><i></i><span>CHRISTIAN CONTENT</span><i></i><span>CINEMATOGRAPHY</span>
-      </div>
-    </section>
-
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container two-column">
-        <div class="section-heading reveal">
-          <p class="kicker">01 / About</p>
-          <h2 id="about-title">Creative thinking across code and camera.</h2>
-        </div>
-        <div class="about-copy reveal">
-          <div class="about-intro">
-            <figure class="about-photo">
-              <img src="assets/ifiok-profile.webp" alt="Portrait of Ifiok Stanislaus" width="720" height="900" loading="lazy">
-              <figcaption>Ifiok Stanislaus</figcaption>
-            </figure>
-            <p class="large-copy">I create websites and visual content that help ideas connect with people.</p>
-          </div>
-          <p>I’m a 300-level Software Engineering student at the Federal University of Technology, Ikot Abasi. I currently work with HTML and CSS while learning JavaScript and React, with the goal of becoming a professional frontend developer.</p>
-          <p>Beyond the browser, I serve as a videographer, cinematographer, and video editor at Lifegate Power Ministries. My work is grounded in creativity, continuous learning, and purpose.</p>
-          <div class="principles">
-            <div><strong>01</strong><span>Purpose-led creativity</span></div>
-            <div><strong>02</strong><span>Learn by building</span></div>
-            <div><strong>03</strong><span>Clear visual stories</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section panel-section" id="skills" aria-labelledby="skills-title">
+    <!-- Work -->
+    <section class="section work" id="work" aria-labelledby="work-heading">
       <div class="container">
-        <div class="section-heading heading-row reveal">
-          <div><p class="kicker">02 / Capabilities</p><h2 id="skills-title">Skills in progress.<br>Creativity in practice.</h2></div>
-          <p>I’m building a focused foundation in frontend development while applying four years of hands-on visual media experience.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <span class="card-number">01</span>
-            <h3>Frontend Foundations</h3>
-            <p>Semantic structure and responsive visual styling for modern web interfaces.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>Responsive Design</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">02</span>
-            <h3>Currently Learning</h3>
-            <p>Growing toward interactive, component-driven web experiences.</p>
-            <ul class="tags"><li>JavaScript</li><li>React</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">03</span>
-            <h3>Visual Production</h3>
-            <p>Capturing and shaping moments into focused, engaging visual stories.</p>
-            <ul class="tags"><li>Videography</li><li>Cinematography</li><li>Editing</li></ul>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">04</span>
-            <h3>Tools & Strengths</h3>
-            <p>A practical workflow supported by curiosity and creative problem-solving.</p>
-            <ul class="tags"><li>VS Code</li><li>GitHub</li><li>CapCut</li><li>Creativity</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
+        <header class="section-header reveal">
+          <p class="section-label">Selected work</p>
+          <h2 id="work-heading" class="section-title">Projects that show how I work</h2>
+          <p class="section-lead">
+            Video-first portfolio: church and worship edits used publicly, plus a school web project.
+            Case studies stay factual — no inflated results.
+          </p>
+        </header>
 
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-heading heading-row reveal">
-          <div><p class="kicker">03 / Selected work</p><h2 id="work-title">Work made to be<br>seen and understood.</h2></div>
-          <p>This collection will grow with new builds and visual stories. Current work is presented transparently while it develops.</p>
-        </div>
-
-        <article class="featured-project reveal">
-          <div class="project-visual web-mockup" role="img" aria-label="Stylized preview of the portfolio website project">
-            <div class="browser-bar"><span></span><span></span><span></span><small>ifiok / portfolio</small></div>
-            <div class="mock-page">
-              <div class="mock-nav"></div>
-              <div class="mock-kicker"></div>
-              <div class="mock-title"></div><div class="mock-title short"></div>
-              <div class="mock-text"></div><div class="mock-text shorter"></div>
-              <div class="mock-button"></div>
-              <div class="mock-orb">IS</div>
+        <!-- Featured reel -->
+        <article class="reel-feature reveal" aria-labelledby="reel-title">
+          <div class="reel-media">
+            <div class="media-placeholder reel-placeholder">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <p>Video reel placeholder</p>
+              <p class="media-note">Drop your reel link or embed here later</p>
             </div>
           </div>
-          <div class="project-info">
-            <div class="project-topline"><span>Featured build</span><span>In development · 2026</span></div>
-            <h3>Personal Creative Portfolio</h3>
-            <p>A responsive portfolio designed to present my creative work, video showcase, developing frontend skills, and professional services in one focused experience.</p>
-            <dl class="project-details">
-              <div><dt>Role</dt><dd>Designer & Frontend Developer</dd></div>
-              <div><dt>Built with</dt><dd>HTML · CSS · JavaScript</dd></div>
-              <div><dt>Focus</dt><dd>Creative work presentation</dd></div>
-            </dl>
-            <span class="text-link muted">Repository and live demo coming soon</span>
+          <div class="reel-body">
+            <p class="card-tag">Featured · Reel</p>
+            <h3 id="reel-title">Editing reel — church &amp; worship</h3>
+            <div class="case-block">
+              <h4>Problem</h4>
+              <p>Churches and ministry teams often have strong messages trapped in long, raw recordings that are hard to share.</p>
+            </div>
+            <div class="case-block">
+              <h4>Approach</h4>
+              <p>Cut for clarity and pace in CapCut — structure the story, clean transitions, and export formats ready for social and service recaps.</p>
+            </div>
+            <div class="case-block">
+              <h4>Outcome</h4>
+              <p>A compilation of real edits used publicly by church and ministry channels. Full reel media to be linked when you provide it.</p>
+            </div>
+            <div class="tech-row" aria-label="Tools used">
+              <span class="chip">CapCut</span>
+              <span class="chip">Story structure</span>
+              <span class="chip">Social export</span>
+            </div>
+            <div class="card-actions">
+              <a href="#contact" class="btn btn-primary btn-sm">Request the reel</a>
+              <span class="btn btn-ghost btn-sm is-disabled" title="Add link later">Watch reel — soon</span>
+            </div>
           </div>
         </article>
 
-        <div class="video-heading reveal">
-          <div><p class="kicker">Video showcase</p><h3>Stories behind the lens</h3></div>
-          <p>Selected church events and creative productions will appear here as they are prepared for the web.</p>
-        </div>
-        <div class="video-grid">
-          <article class="video-card reveal">
-            <div class="video-thumb video-one"><button class="play-button" type="button" aria-label="Video sample coming soon">▶</button><span>Sample coming soon</span></div>
-            <div><p>Event Coverage</p><span>Videography · Cinematography</span></div>
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" aria-labelledby="p1-title">
+            <div class="project-media">
+              <div class="media-placeholder">
+                <span class="media-icon" aria-hidden="true">▶</span>
+                <span>Sample edit</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="card-tag">Video · Church</p>
+              <h3 id="p1-title">Sermon &amp; service recaps</h3>
+              <p class="project-desc">
+                Condensed sermon and service moments into shareable recaps so congregations and online viewers can revisit the message.
+              </p>
+              <div class="case-mini">
+                <p><strong>Role:</strong> Video editor (footage provided by client/team)</p>
+                <p><strong>Stack:</strong> CapCut</p>
+                <p><strong>Result:</strong> Published on church / social channels</p>
+              </div>
+              <div class="tech-row">
+                <span class="chip">CapCut</span>
+                <span class="chip">Ministry</span>
+              </div>
+            </div>
           </article>
-          <article class="video-card reveal">
-            <div class="video-thumb video-two"><button class="play-button" type="button" aria-label="Video sample coming soon">▶</button><span>Sample coming soon</span></div>
-            <div><p>Faith & Community</p><span>Content creation · Editing</span></div>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" aria-labelledby="p2-title">
+            <div class="project-media">
+              <div class="media-placeholder">
+                <span class="media-icon" aria-hidden="true">▶</span>
+                <span>Sample edit</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="card-tag">Video · Worship</p>
+              <h3 id="p2-title">Worship &amp; event highlights</h3>
+              <p class="project-desc">
+                Highlight edits from worship and ministry events — paced for emotion and clarity, ready for public posting.
+              </p>
+              <div class="case-mini">
+                <p><strong>Role:</strong> Freelance / media team editor</p>
+                <p><strong>Stack:</strong> CapCut</p>
+                <p><strong>Result:</strong> Used publicly by ministry teams</p>
+              </div>
+              <div class="tech-row">
+                <span class="chip">CapCut</span>
+                <span class="chip">Events</span>
+              </div>
+            </div>
           </article>
-          <article class="video-card reveal">
-            <div class="video-thumb video-three"><button class="play-button" type="button" aria-label="Video sample coming soon">▶</button><span>Sample coming soon</span></div>
-            <div><p>Creative Short</p><span>Direction · Post-production</span></div>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" aria-labelledby="p3-title">
+            <div class="project-media">
+              <div class="media-placeholder">
+                <span class="media-icon" aria-hidden="true">▶</span>
+                <span>Sample edit</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="card-tag">Video · Client work</p>
+              <h3 id="p3-title">Creator &amp; small-brand edits</h3>
+              <p class="project-desc">
+                Practical freelance edits for creators and small brands alongside church work — focused on clean delivery from provided footage.
+              </p>
+              <div class="case-mini">
+                <p><strong>Role:</strong> Freelance video editor</p>
+                <p><strong>Stack:</strong> CapCut</p>
+                <p><strong>Result:</strong> Client delivery for publish</p>
+              </div>
+              <div class="tech-row">
+                <span class="chip">CapCut</span>
+                <span class="chip">Freelance</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 — web -->
+          <article class="project-card reveal" aria-labelledby="p4-title">
+            <div class="project-media project-media-web">
+              <div class="media-placeholder">
+                <span class="media-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span>Web project</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="card-tag">Web · School</p>
+              <h3 id="p4-title">School website assignment</h3>
+              <p class="project-desc">
+                A coursework website built to practice structure, layout, and fundamentals — part of the software engineering path.
+              </p>
+              <div class="case-mini">
+                <p><strong>Role:</strong> Student developer</p>
+                <p><strong>Stack:</strong> HTML, CSS, JavaScript</p>
+                <p><strong>Result:</strong> Completed academic project</p>
+              </div>
+              <div class="tech-row">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+              </div>
+              <div class="card-actions">
+                <span class="btn btn-ghost btn-sm is-disabled" title="Add demo later">Live demo — soon</span>
+                <span class="btn btn-ghost btn-sm is-disabled" title="Add repo later">GitHub — soon</span>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section panel-section" id="experience" aria-labelledby="experience-title">
-      <div class="container two-column">
-        <div class="section-heading reveal"><p class="kicker">04 / Journey</p><h2 id="experience-title">Learning, serving,<br>creating.</h2></div>
-        <div class="timeline reveal">
-          <article>
-            <div class="timeline-marker"></div>
-            <p class="timeline-date">4 years · Present</p>
-            <h3>Videographer, Cinematographer & Video Editor</h3>
-            <p class="timeline-place">Lifegate Power Ministries · Ikot Abasi</p>
-            <p>Supports church events and ministry communication through video coverage, cinematic storytelling, and post-production.</p>
-          </article>
-          <article>
-            <div class="timeline-marker"></div>
-            <p class="timeline-date">Expected graduation · 2029</p>
-            <h3>B.Eng. Software Engineering</h3>
-            <p class="timeline-place">Federal University of Technology, Ikot Abasi</p>
-            <p>Currently in 300 level, developing a foundation in software engineering with an increasing focus on frontend development.</p>
-          </article>
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <header class="section-header reveal">
+          <p class="section-label">About</p>
+          <h2 id="about-heading" class="section-title">A reliable creative who delivers</h2>
+        </header>
+        <div class="about-content reveal">
+          <p class="about-lead">
+            I chose software engineering because technology is shaping the future — and I want to build inside it.
+            Along the way I found another craft I take seriously: editing video that helps people receive a message clearly.
+          </p>
+          <p>
+            As a 300-level B.Tech Software Engineering student at the Federal University of Technology, Ikot Abasi,
+            I’m growing my technical foundation (HTML and CSS with confidence, JavaScript still rising).
+            In parallel, I edit for churches, creators, and small brands — mostly from footage clients provide —
+            and serve on a church media team where teamwork and deadlines are real.
+          </p>
+          <p>
+            The problems I enjoy sit at the intersection of <strong>content and communication</strong>:
+            making a long recording watchable, a moment shareable, a message easier to grasp.
+            What excites me most is mixing creativity with technology — and collaborating with people who care about the outcome.
+          </p>
+          <p>
+            I work with <strong>creativity and honesty</strong>. I want you to remember me as someone who delivers what we agreed —
+            and keeps improving. Faith shapes how I show up: with integrity and service, without noise.
+          </p>
+          <ul class="about-points">
+            <li>
+              <span class="point-label">Now</span>
+              <span>Freelance video for ministries · SE studies · media team service</span>
+            </li>
+            <li>
+              <span class="point-label">Next 3–5 yrs</span>
+              <span>Software role + serious creative side work</span>
+            </li>
+            <li>
+              <span class="point-label">Proud of</span>
+              <span>Serving faithfully on the church media team</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section" id="services" aria-labelledby="services-title">
+    <!-- Skills -->
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
       <div class="container">
-        <div class="section-heading heading-row reveal">
-          <div><p class="kicker">05 / Services</p><h2 id="services-title">How I can help.</h2></div>
-          <p>Focused creative support for individuals, ministries, and growing brands.</p>
-        </div>
-        <div class="services-list">
-          <article class="service-item reveal"><span>01</span><div><h3>Frontend Website Development</h3><p>Clean, responsive web pages built with strong HTML and CSS foundations.</p></div><span aria-hidden="true">↗</span></article>
-          <article class="service-item reveal"><span>02</span><div><h3>Videography & Cinematography</h3><p>Purposeful event coverage and visual storytelling with a cinematic eye.</p></div><span aria-hidden="true">↗</span></article>
-          <article class="service-item reveal"><span>03</span><div><h3>Video Editing</h3><p>Clear, engaging edits for events, social content, and creative productions.</p></div><span aria-hidden="true">↗</span></article>
-          <article class="service-item reveal"><span>04</span><div><h3>Christian Content Creation</h3><p>Faith-centred digital content shaped for connection, clarity, and impact.</p></div><span aria-hidden="true">↗</span></article>
+        <header class="section-header reveal">
+          <p class="section-label">Skills</p>
+          <h2 id="skills-heading" class="section-title">What I bring — stated honestly</h2>
+          <p class="section-lead">Levels reflect where I am today. No exaggeration.</p>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skills-group reveal">
+            <h3 class="skills-group-title">Creative</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">Video editing (CapCut)</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 65%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">Content creation / social</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 60%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">Visual storytelling</span>
+                  <span class="skill-level">Practiced</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 62%"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills-group reveal">
+            <h3 class="skills-group-title">Technical</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 60%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 58%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-level">Beginner</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 30%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-top">
+                  <span class="skill-name">Git / GitHub</span>
+                  <span class="skill-level">In use</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true"><span style="--level: 45%"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills-group skills-group-note reveal">
+            <h3 class="skills-group-title">Growing on purpose</h3>
+            <p>
+              I’m actively improving <strong>UI/UX polish and design sense</strong> —
+              so the work looks as clear as the message it carries.
+              Backend is not a featured strength yet; I stay honest about scope.
+            </p>
+            <div class="tech-row">
+              <span class="chip">Fast learner</span>
+              <span class="chip">Code + creative bridge</span>
+              <span class="chip">UI polish ↑</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <p class="kicker">06 / Start a conversation</p>
-          <h2 id="contact-title">Have a story to tell<br>or an idea to build?</h2>
-          <p>Tell me what you’re working on. I’m available for creative service enquiries and open to full-time frontend opportunities.</p>
-          <a class="contact-email" href="mailto:ifiokawrence401@gmail.com">ifiokawrence401@gmail.com <span aria-hidden="true">↗</span></a>
-          <a class="contact-phone" href="tel:+2348138192832">+234 813 819 2832</a>
-        </div>
-        <form class="contact-form reveal" id="contact-form">
-          <div class="field-row">
-            <label>Name<input type="text" name="name" autocomplete="name" required placeholder="Your name"></label>
-            <label>Email<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <!-- Experience -->
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-label">Experience</p>
+          <h2 id="experience-heading" class="section-title">Real responsibility, real delivery</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <h3>Freelance Video Editor</h3>
+                <span class="timeline-when">Ongoing</span>
+              </div>
+              <p class="timeline-org">Clients: churches, creators, small brands</p>
+              <ul class="timeline-duties">
+                <li>Edit footage provided by clients into clear, publish-ready videos</li>
+                <li>Focus on church, worship, and ministry storytelling</li>
+                <li>Deliver practical cuts suited for social and public channels</li>
+              </ul>
+              <p class="timeline-learn"><strong>Learned:</strong> Visual storytelling and clarity under real expectations</p>
+              <div class="tech-row">
+                <span class="chip">CapCut</span>
+                <span class="chip">Client delivery</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <h3>Media / Video Team Member</h3>
+                <span class="timeline-when">Ongoing</span>
+              </div>
+              <p class="timeline-org">Church media team</p>
+              <ul class="timeline-duties">
+                <li>Contribute to church media and video needs as part of a team</li>
+                <li>Collaborate on content that supports services and ministry communication</li>
+              </ul>
+              <p class="timeline-learn"><strong>Skills:</strong> Teamwork in ministry and media · <strong>Proud of:</strong> faithful service</p>
+              <div class="tech-row">
+                <span class="chip">Teamwork</span>
+                <span class="chip">Ministry media</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-label">Education</p>
+          <h2 id="education-heading" class="section-title">Where I’m building the engineering foundation</h2>
+        </header>
+
+        <article class="edu-card reveal">
+          <div class="edu-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 1 3 3 6 3s6-2 6-3v-5"/>
+            </svg>
           </div>
-          <label>What do you need?
-            <select name="service" required>
-              <option value="">Choose a service</option>
-              <option>Frontend website</option><option>Videography / cinematography</option><option>Video editing</option><option>Christian content creation</option><option>Full-time opportunity</option><option>Something else</option>
-            </select>
-          </label>
-          <label>Project details<textarea name="message" required rows="5" placeholder="Tell me about your idea, timeline, and goals..."></textarea></label>
-          <button class="button button-primary" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
-          <p class="form-note" id="form-note" aria-live="polite">This form opens your email app—no information is stored.</p>
-        </form>
+          <div class="edu-body">
+            <h3>B.Tech Software Engineering</h3>
+            <p class="edu-school">Federal University of Technology, Ikot Abasi</p>
+            <p class="edu-meta">300 Level · Year 3 · Nigeria</p>
+            <p class="edu-note">
+              Formal training in software engineering alongside hands-on creative practice.
+              Certifications and extra courses will appear here when completed.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <header class="section-header reveal">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-heading" class="section-title">Let’s talk about your next edit</h2>
+          <p class="section-lead">
+            Churches, ministries, and nonprofits — if you need clear video from the footage you already have,
+            send a message. I respond as a reliable creative who delivers.
+          </p>
+        </header>
+
+        <div class="contact-panel reveal">
+          <form class="contact-form" id="contact-form" novalidate data-mailto="ifiokawrence401@gmail.com">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your name" />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-row">
+              <label for="org">Organization <span class="optional">(optional)</span></label>
+              <input type="text" id="org" name="org" autocomplete="organization" placeholder="Church, ministry, or team" />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="What do you need edited? Timeline? Links to footage?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite">
+              Opens your email app with the message filled in — nothing is stored on this site.
+            </p>
+          </form>
+        </div>
+
+        <aside class="contact-aside reveal">
+          <div class="aside-card">
+            <h3>Direct</h3>
+            <p class="aside-email">
+              <span class="aside-label">Email</span>
+              <a href="mailto:ifiokawrence401@gmail.com">ifiokawrence401@gmail.com</a>
+            </p>
+            <a class="btn btn-secondary btn-sm" id="cv-download" href="#" aria-disabled="true">Download CV — add file later</a>
+          </div>
+
+          <div class="aside-card">
+            <h3>Elsewhere</h3>
+            <ul class="social-list">
+              <li>
+                <a href="https://github.com/ifioklawrence401-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </li>
+              <li><span class="social-muted">Instagram — add later</span></li>
+              <li><span class="social-muted">YouTube — add later</span></li>
+            </ul>
+          </div>
+
+          <div class="aside-card aside-card-accent">
+            <h3>Best fit</h3>
+            <p>Sermon recaps, worship highlights, ministry events, and clear social cuts for faith-aligned teams.</p>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-main">
-        <a class="brand" href="#top"><span class="brand-mark">IS</span><span class="brand-name">Ifiok Stanislaus</span></a>
-        <p>Software engineering student.<br>Frontend learner. Visual storyteller.</p>
-        <nav class="social-links" aria-label="Social links, profiles coming soon">
-          <span title="Link coming soon">GitHub</span><span title="Link coming soon">LinkedIn</span><span title="Link coming soon">Instagram</span><span title="Link coming soon">YouTube</span><span title="Link coming soon">TikTok</span><span title="Link coming soon">X</span><span title="Link coming soon">Facebook</span>
-        </nav>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">IS</span>
+        <div>
+          <p class="footer-name">Ifiok Stanislaus</p>
+          <p class="footer-tag">Video Editor &amp; Software Engineering Student</p>
+        </div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> Ifiok Stanislaus</span><span>Designed with clarity, creativity & purpose.</span><a href="#top">Back to top ↑</a></div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year"></span> Ifiok Stanislaus. Built with care — no fake claims.</p>
     </div>
   </footer>
-  <script src="script.js" defer></script>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
